@@ -1,7 +1,12 @@
+import pytest
 import torch
 
 from src.tapvid360.common.conversions.mapper import Mappers
-from src.tapvid360.data_generation.sequences.main import are_points_in_frame
+
+try:
+    from src.tapvid360.data_generation.sequences.main import are_points_in_frame
+except ImportError as e:  # stage 3 imports the data-generation dependencies
+    pytest.skip(f"needs requirements-generation.txt ({e})", allow_module_level=True)
 
 W, H = 320, 240
 
