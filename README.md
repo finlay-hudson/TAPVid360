@@ -85,7 +85,7 @@ In the tables below, IF means in frame and OOF out of frame. Each cell gives the
 | `SPIN_Y` | 13 | 0.3412 | 0.0035 | 7.39 | 49.23 |
 | `STATIC` | 6 | 0.3212 | 0.0207 | 5.13 | 24.10 |
 
-The v1.0 values were rescored with this repository's evaluation code, using the paper's saved predictions. The TAPIR, BootsTAPIR and TAPNext predictions had not been kept, so those three were re-run. These v1.0 values match the paper's Table 3 to within 0.003 accuracy and 0.3°. CoTracker360 matches Tables 3 and 4 exactly. \*TAPIP3D was scored over 1,279 samples and CoTracker3 over 8,137, the samples with saved predictions.
+The v1.0 values were rescored with this repository's evaluation code, using the paper's saved predictions. The TAPIR, BootsTAPIR and TAPNext predictions had not been kept, so those three were re-run. These v1.0 values match the paper's Table 3 to within 0.005 accuracy and 0.4°. CoTracker360 matches Table 3 exactly, and Table 4 to within 0.0007. \*TAPIP3D was scored over 1,279 samples and CoTracker3 over 8,137, the samples with saved predictions.
 
 The paper's conclusions do not change: CoTracker360 is still clearly the best method out of frame. In frame, the baselines' errors are much smaller than v1.0 suggested. For example, CoTracker3's in-frame AD drops from 17.81° to 3.53°.
 
